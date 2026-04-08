@@ -1,0 +1,13 @@
+.mainImageDiv {
+    height: 400px;
+    width: 800px;
+}
+
+.splitDiv {
+    padding-top: 100px;
+    padding-bottom: 0px;
+}
+
+.mainImagesDisplay{
+    display: inline-flex;
+}
